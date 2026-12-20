@@ -20,7 +20,7 @@ claude plugin install wuripay --marketplace wuripay/claude-plugin
 
 Then run `/mcp`, pick **wuripay** and choose **Authenticate**. Your browser opens WuriPay, where you choose what Claude may do. There is no key to copy.
 
-You need a WuriPay account with the **Enterprise** plan, yours or your company's.
+You need a WuriPay account with an active subscription, yours or your company's. The 7-day free trial includes 15 view-only requests.
 
 ## What you can do
 
@@ -64,7 +64,7 @@ Vos factures, vos devis, vos clients et les appels d'offres, directement dans Cl
 /plugin install wuripay --marketplace wuripay/claude-plugin
 ```
 
-Tapez ensuite `/mcp`, choisissez **wuripay** puis **Authenticate** : votre navigateur ouvre WuriPay, où vous choisissez ce que Claude peut faire. Il n'y a aucune clé à copier. Il faut un compte WuriPay avec le plan **Entreprise**, le vôtre ou celui de votre société.
+Tapez ensuite `/mcp`, choisissez **wuripay** puis **Authenticate** : votre navigateur ouvre WuriPay, où vous choisissez ce que Claude peut faire. Il n'y a aucune clé à copier. Il faut un compte WuriPay avec un abonnement actif, le vôtre ou celui de votre société. L'essai gratuit de 7 jours comprend 15 demandes, en consultation.
 
 | Commande | Pour |
 |---|---|
