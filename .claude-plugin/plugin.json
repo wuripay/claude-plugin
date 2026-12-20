@@ -1,0 +1,16 @@
+{
+  "name": "wuripay",
+  "displayName": "WuriPay",
+  "version": "1.0.0",
+  "description": "Invoices, quotes, clients, public tenders and tender results from your WuriPay account. Ask in your own words: Claude prepares drafts, you review and send them. Secure browser sign-in, no key to copy.",
+  "author": {
+    "name": "WuriPay",
+    "email": "hello@wuripay.com",
+    "url": "https://wuripay.com"
+  },
+  "homepage": "https://wuripay.com",
+  "license": "MIT",
+  "keywords": ["invoicing", "quotes", "tenders", "public-procurement", "africa", "facturation", "appels-d-offres"],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://wuripay.com/confidentialite"
+}

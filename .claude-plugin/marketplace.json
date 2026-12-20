@@ -1,0 +1,15 @@
+{
+  "name": "wuripay",
+  "owner": {
+    "name": "WuriPay",
+    "email": "hello@wuripay.com"
+  },
+  "description": "The official WuriPay plugin, straight from its repository.",
+  "plugins": [
+    {
+      "name": "wuripay",
+      "source": "./",
+      "description": "Invoices, quotes, clients, public tenders and tender results from your WuriPay account."
+    }
+  ]
+}

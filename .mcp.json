@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wuripay": {
+      "type": "http",
+      "url": "https://wuripay.com/api/mcp"
+    }
+  }
+}
