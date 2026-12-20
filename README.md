@@ -52,7 +52,7 @@ Tender results currently cover Burkina Faso.
 - Download links are private and expire after 15 minutes.
 - Disconnect an assistant at any time in WuriPay, under **API › Connected agents**. It takes effect immediately.
 
-[Privacy policy](https://wuripay.com/confidentialite) · Questions: hello@wuripay.com
+[Help](https://wuripay.com/en/assistants-ia) · [Privacy policy](https://wuripay.com/confidentialite) · Questions: hello@wuripay.com
 
 ## En français
 
@@ -75,3 +75,5 @@ Tapez ensuite `/mcp`, choisissez **wuripay** puis **Authenticate** : votre navig
 | `/wuripay:resultats` | Savoir qui a gagné un marché, à quel prix, avec le classement officiel |
 
 Claude ne peut ni envoyer un document, ni enregistrer un paiement, ni supprimer. Vous coupez l'accès quand vous voulez dans WuriPay, rubrique **API › Agents connectés**. Les résultats de marchés couvrent pour l'instant le Burkina Faso.
+
+[Aide complète](https://wuripay.com/assistants-ia) · [Politique de confidentialité](https://wuripay.com/confidentialite)

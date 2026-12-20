@@ -8,7 +8,7 @@
     "email": "hello@wuripay.com",
     "url": "https://wuripay.com"
   },
-  "homepage": "https://wuripay.com",
+  "homepage": "https://wuripay.com/en/assistants-ia",
   "license": "MIT",
   "keywords": ["invoicing", "quotes", "tenders", "public-procurement", "africa", "facturation", "appels-d-offres"],
   "icon": "./.claude-plugin/icon.png",
